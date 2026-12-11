@@ -1,0 +1,10 @@
+{
+  "label_to_id": {
+    "ham": 0,
+    "spam": 1
+  },
+  "id_to_label": {
+    "0": "ham",
+    "1": "spam"
+  }
+}

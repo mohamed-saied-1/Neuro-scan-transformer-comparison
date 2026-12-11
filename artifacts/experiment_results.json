@@ -1,0 +1,79 @@
+{
+  "project": "SMS Spam Detection — Transformer Comparison",
+  "dataset": {
+    "name": "SMS Spam Collection",
+    "source": "UCI Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/228/sms",
+    "download_url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+    "license": "CC BY 4.0",
+    "citation": "Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection. UCI Machine Learning Repository. https://doi.org/10.24432/C5CC84",
+    "cleaned_message_count": 5160
+  },
+  "task": "Binary text classification: ham / spam",
+  "split": {
+    "train_count": 3612,
+    "validation_count": 516,
+    "test_count": 1032,
+    "random_seed": 42,
+    "stratified": true
+  },
+  "preprocessing": "Lowercase and normalize whitespace; keep punctuation, digits, symbols, and URLs.",
+  "scratch_model": {
+    "architecture": "Encoder-only Transformer implemented manually in PyTorch",
+    "pretrained_weights": false,
+    "vocab_size": 7197,
+    "max_length": 100,
+    "d_model": 64,
+    "num_heads": 4,
+    "num_layers": 2,
+    "feed_forward_dim": 256,
+    "batch_size": 32,
+    "max_epochs": 12,
+    "learning_rate": 0.001,
+    "best_epoch": 6,
+    "training_time_seconds": 30.345070814999985,
+    "parameter_count": 560706
+  },
+  "pretrained_model": {
+    "checkpoint": "google/bert_uncased_L-2_H-128_A-2",
+    "fine_tuned": true,
+    "max_length": 100,
+    "batch_size": 16,
+    "max_epochs": 4,
+    "learning_rate": 2e-05,
+    "best_epoch": 4,
+    "fine_tuning_time_seconds": 11.348116625999978,
+    "parameter_count": 4386178
+  },
+  "hardware": {
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "pytorch_version": "2.14.1+cu130"
+  },
+  "test_metrics": [
+    {
+      "Model": "Scratch Transformer",
+      "Accuracy": 0.9699612403100775,
+      "Macro Precision": 0.9273453584227873,
+      "Macro Recall": 0.9359098451327434,
+      "Macro F1": 0.9315671825367116,
+      "Spam Precision": 0.8702290076335878,
+      "Spam Recall": 0.890625,
+      "Average Inference Latency (ms/message)": 2.7240509500006738,
+      "Parameters": 560706,
+      "Training Time (seconds)": 30.345070814999985
+    },
+    {
+      "Model": "Fine-tuned BERT-Tiny",
+      "Accuracy": 0.9844961240310077,
+      "Macro Precision": 0.9702998436833878,
+      "Macro Recall": 0.9576189159292036,
+      "Macro F1": 0.9638389572164406,
+      "Spam Precision": 0.9516129032258065,
+      "Spam Recall": 0.921875,
+      "Average Inference Latency (ms/message)": 3.33660859000247,
+      "Parameters": 4386178,
+      "Training Time (seconds)": 11.348116625999978
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿NEURO//SCAN GitHub release preparation report
+Created: 2026-12-11 21:12:42
+Source folder: Transformer-Comparison
+Output folder: NEURO-SCAN-Public-Repo
+Files copied from application: 38
+Maximum individual file size: 50 MB
+
+Files skipped because they looked sensitive or were local-only:
+  - src/ui/__pycache__/components.cpython-313.pyc
+  - src/ui/__pycache__/diagrams.cpython-313.pyc
+  - src/ui/__pycache__/icons.cpython-313.pyc
+  - src/ui/__pycache__/theme.cpython-313.pyc
+  - src/ui/__pycache__/__init__.cpython-313.pyc
+  - src/views/__pycache__/architecture.cpython-313.pyc
+  - src/views/__pycache__/detector.cpython-313.pyc
+  - src/views/__pycache__/methodology.cpython-313.pyc
+  - src/views/__pycache__/overview.cpython-313.pyc
+  - src/views/__pycache__/performance.cpython-313.pyc
+  - src/views/__pycache__/__init__.cpython-313.pyc
+  - src/__pycache__/config.cpython-313.pyc
+  - src/__pycache__/data_loader.cpython-313.pyc
+  - src/__pycache__/inference.cpython-313.pyc
+  - src/__pycache__/model_loader.cpython-313.pyc
+  - src/__pycache__/scratch_model.cpython-313.pyc
+  - src/__pycache__/__init__.cpython-313.pyc
+
+Files skipped because they exceeded the GitHub-friendly size limit:
+  (none)
+
+Review notebooks, CSV contents, and generated outputs before publishing; this script filters filenames and folders but does not redact text inside files.
+
+Missing expected files:
+  (none)

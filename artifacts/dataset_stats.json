@@ -1,0 +1,40 @@
+{
+    "dataset_name": "SMS Spam Collection",
+    "source": "UCI Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/228/sms",
+    "license": "CC BY 4.0",
+    "original_message_count": 5574,
+    "cleaned_message_count": 5160,
+    "rows_removed_during_cleaning": 414,
+    "total_messages": 5160,
+    "class_distribution": {
+        "ham": 4518,
+        "spam": 642
+    },
+    "split_counts": {
+        "train": 3612,
+        "validation": 516,
+        "test": 1032
+    },
+    "split_class_distribution": {
+        "train": {
+            "ham": 3162,
+            "spam": 450
+        },
+        "validation": {
+            "ham": 452,
+            "spam": 64
+        },
+        "test": {
+            "ham": 904,
+            "spam": 128
+        }
+    },
+    "split_percentages": {
+        "train": 70.0,
+        "validation": 10.0,
+        "test": 20.0
+    },
+    "random_seed": 42,
+    "stratified": true
+}
